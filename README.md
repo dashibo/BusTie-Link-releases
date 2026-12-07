@@ -1,13 +1,17 @@
 # BusTie-Link
 
-One Windows companion for the kobiwaldi MSFS 2024 EFB apps. It brings the apps to your phone, tablet or browser, shares sim data with the native MSFS 2024 EFB, and keeps every installed app up to date from one update center.
+One small Windows program for the kobiwaldi MSFS 2024 EFB apps. It brings the apps to your phone,
+tablet or browser, shares sim data with the native MSFS 2024 EFB, and keeps your installed apps up
+to date from one place.
 
-**You do not need to download anything here.** BusTie-Link comes with the setup of each kobiwaldi EFB app and updates itself through its update center.
+**You do not need to download anything here.** BusTie-Link comes with the setup of each kobiwaldi
+EFB app and updates itself.
 
 This repository only holds the release files that the update center reads:
 
 - `BusTie-Link.exe`
-- `BusTie-Link.exe.sha256`
+- `BusTie-Link.exe.sha256` (checksum)
+- `BusTie-Link.exe.sig` (signature - BusTie-Link installs only updates signed by kobiwaldi)
 
 ## Requirements
 
