@@ -11,7 +11,7 @@ This repository only holds the release files that the update center reads:
 
 - `BusTie-Link.exe`
 - `BusTie-Link.exe.sha256` (checksum)
-- `BusTie-Link.exe.sig` (signature - BusTie-Link installs only updates signed by kobiwaldi)
+
 
 ## Requirements
 

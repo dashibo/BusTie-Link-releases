@@ -1,5 +1,9 @@
 # Changelog
 
+1.1.4 (2026-12-07)  
+Fixed a rare error when BusTie-Link was closed by a setup or an update while its Updates or Settings window was open.  
+Updates no longer need a separate signature file - every download is still checked against its SHA-256 checksum before it is installed.  
+
 1.1.3 (2026-12-07)  
 BusTie-Link now checks for updates when it starts and every 30 minutes while it runs.  
 It tells you about a new version right away, or after your flight when the sim is running, and again at every start until you install or skip it.  
