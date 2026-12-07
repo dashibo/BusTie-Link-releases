@@ -1,5 +1,10 @@
 # Changelog
 
+1.1.3 (2026-12-07)  
+BusTie-Link now checks for updates when it starts and every 30 minutes while it runs.  
+It tells you about a new version right away, or after your flight when the sim is running, and again at every start until you install or skip it.  
+The update notification has its own icon, and the Updates window shows each version only once, with its date.  
+
 1.1.2 (2026-12-07)  
 The setup now asks where BusTie-Link should go, the first time it is installed.  
 BusTie-Link has its own entry in Windows Installed apps, so you can see and remove it there.  
