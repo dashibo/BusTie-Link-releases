@@ -1,5 +1,9 @@
 # Changelog
 
+1.2.1 (2026-12-07)  
+The beta switches in the Updates window are now folded away - click "Beta versions" to open them, one switch per line.  
+In the list a normal update is white, a beta version orange and "Back to stable" grey.  
+
 1.2.0 (2026-12-07)  
 Beta versions can now be chosen per app in the Updates window - one switch for each app and for BusTie-Link.  
 Turning beta off on a beta version offers "Back to stable": the latest stable version, installed with one click. Your data stay.  
