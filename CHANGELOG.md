@@ -1,5 +1,10 @@
 # Changelog
 
+1.2.0 (2026-12-07)  
+Beta versions can now be chosen per app in the Updates window - one switch for each app and for BusTie-Link.  
+Turning beta off on a beta version offers "Back to stable": the latest stable version, installed with one click. Your data stay.  
+The Settings window is tidier: the update check and the beta switches live in the Updates window.  
+
 1.1.4 (2026-12-07)  
 Fixed a rare error when BusTie-Link was closed by a setup or an update while its Updates or Settings window was open.  
 Updates no longer need a separate signature file - every download is still checked against its SHA-256 checksum before it is installed.  
